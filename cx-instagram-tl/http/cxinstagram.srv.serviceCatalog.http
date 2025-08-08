@@ -1,0 +1,48 @@
+@server = http://localhost:4004
+@auth = Authorization: Basic alice:
+
+
+### cxinstagram.srv.serviceCatalog.InstagramPosts
+GET {{server}}/odata/v4/service-catalog/InstagramPosts
+Content-Type: application/json
+{{auth}}
+
+
+### cxinstagram.srv.serviceCatalog.InstagramPosts
+POST {{server}}/odata/v4/service-catalog/InstagramPosts
+Content-Type: application/json
+{{auth}}
+
+{
+  "ID": "8801327e-68e5-4505-8d40-7f76a8650823",
+  "EMAIL": "EMAIL-8801327",
+  "POST": "POST-8801327",
+  "LIKES": 58,
+  "NOACTION": false,
+  "CUST1": "CUST1-8801327",
+  "CUST2": "CUST2-8801327",
+  "CUST3": "CUST3-8801327"
+}
+
+
+### cxinstagram.srv.serviceCatalog.InstagramPosts
+PATCH {{server}}/odata/v4/service-catalog/InstagramPosts/8801327e-68e5-4505-8d40-7f76a8650823
+Content-Type: application/json
+{{auth}}
+
+{
+  "ID": "8801327e-68e5-4505-8d40-7f76a8650823",
+  "EMAIL": "EMAIL-8801327",
+  "POST": "POST-8801327",
+  "LIKES": 58,
+  "NOACTION": false,
+  "CUST1": "CUST1-8801327",
+  "CUST2": "CUST2-8801327",
+  "CUST3": "CUST3-8801327"
+}
+
+
+### cxinstagram.srv.serviceCatalog.InstagramPosts
+DELETE {{server}}/odata/v4/service-catalog/InstagramPosts/8801327e-68e5-4505-8d40-7f76a8650823
+Content-Type: application/json
+{{auth}}
